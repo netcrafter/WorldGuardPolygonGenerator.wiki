@@ -1,7 +1,6 @@
-#Welcome to the WorldGuardPolygonGenerator wiki!
+##Menu
+**[Permissions](../Permissions)**
 
-##Permissions
+**[Commands](../Commands)**
 
-##Commands
-
-##Configuration file
+**[Configuration file](../Config)**
