@@ -35,8 +35,8 @@ All commands follow format /wgpg \<command|commandAlias> \<args...>.
 The name you wish to give to the region and the name used by WorldGuard to reference the region. By default you can't create a regions with the name of an existing region. To allow override existing regions enable the `override-existing-region` option in the config or give the player the permission node `wgpg.override`. When running commands from the console it will override existing regions, so be careful.
 
 *Validation rules:*   
-- Alphanumeric, underscores, commas, apostrophes, hyphens and plus signs.
-- Between 1 and 255 character long.
+- Alphanumeric characters, underscores, commas, apostrophes, hyphens and plus signs.
+- Between 1 and 255 characters long.
 - Can't be "\__global\__".
 
 ####radius
