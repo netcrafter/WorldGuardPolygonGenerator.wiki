@@ -1,6 +1,8 @@
 ##Menu
-**[Permissions](./Permissions)**
+**[[Commands|commands]]**
 
-**[Commands](./Commands)**
+**[[Command Examples|command-examples]]**
 
-**[Configuration file](./Config)**
+**[[Permissions|permissions]]**
+
+**[[Configuration file|config]]**
