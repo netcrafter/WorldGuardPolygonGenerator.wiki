@@ -1,7 +1,7 @@
 ##Command List
 All commands follow format /wgpg \<command|commandAlias> \<args...>.
 \<> = required argument. [] = optional argument. Optional arguments must be specified when running WGPG commands from the console.
-- **/wgpg polygon [\<regionName> \<radius> \<vertices> \<offset> \<minY> \<maxY> [X] [Z] [world]**
+- **/wgpg polygon \<regionName> \<radius> \<vertices> \<offset> \<minY> \<maxY> [X] [Z] [world]**
   - Generate polygonal shapes using Worldguard polygonal regions.
   - Alias: p
   - Permission: wgpg.polygon
